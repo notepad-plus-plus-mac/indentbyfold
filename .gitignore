@@ -1,1 +1,6 @@
+# macOS metadata
+.DS_Store
+
+# CMake build output
 build/
+

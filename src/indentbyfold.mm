@@ -183,8 +183,12 @@ static void aboutDlg()
     @autoreleasepool {
         NSAlert *alert = [[NSAlert alloc] init];
         alert.messageText = @"About IndentByFold";
-        alert.informativeText = @"IndentByFold by Ben Bluemel, Frank Fesevur\n\nhttps://github.com/ffes/indentbyfold/\n\nmacOS port";
-        alert.icon = [[NSImage alloc] initWithContentsOfFile:[NSHomeDirectory() stringByAppendingPathComponent:@".notepad++/plugins/Config/logo100px.png"]];
+        alert.informativeText =
+            @"IndentByFold by Ben Bluemel, Frank Fesevur\n\n"
+            @"https://github.com/ffes/indentbyfold/\n\n"
+            @"macOS port";
+        // Default app icon is used — the hardcoded logo100px.png path the
+        // original port tried to load doesn't exist in any known host layout.
         [alert addButtonWithTitle:@"OK"];
         [alert runModal];
     }
