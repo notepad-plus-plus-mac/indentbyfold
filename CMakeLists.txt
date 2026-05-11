@@ -16,5 +16,5 @@ target_include_directories(indentbyfold PRIVATE
     ${SCINTILLA_INCLUDE})
 target_link_libraries(indentbyfold PRIVATE "-framework Cocoa")
 set_target_properties(indentbyfold PROPERTIES PREFIX "" SUFFIX ".dylib")
-set(PLUGIN_INSTALL_DIR "$ENV{HOME}/.notepad++/plugins/indentbyfold")
+set(PLUGIN_INSTALL_DIR "$ENV{HOME}/.nextpad++/plugins/indentbyfold")
 install(TARGETS indentbyfold DESTINATION "${PLUGIN_INSTALL_DIR}")
